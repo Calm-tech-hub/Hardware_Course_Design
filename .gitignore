@@ -32,3 +32,13 @@ backup/
 
 # Optional simulator scratch output
 sim/
+
+# Course report sources and generated PDFs are kept local
+report_latex/
+report_latex_member2/
+report_latex_member3/
+report_latex_team/
+report_figures_cn/
+report_figures_final/
+report_figures_final2/
+report_figures_final2_with_titles/

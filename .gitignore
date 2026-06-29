@@ -1,0 +1,34 @@
+# Vivado generated/cache directories
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+xsim.dir/
+
+# Vivado logs and journals
+*.jou
+*.log
+*.pb
+*.wdb
+*.wdf
+*.wcfg
+*.dcp
+*.exe
+*.str
+*.zip.tmp
+res.zip
+
+# Local editor settings
+.vscode/
+
+# Local agent/tooling metadata
+.agents/
+.codex/
+
+# Backup snapshots, not required to rebuild the current project
+backup/
+
+# Optional simulator scratch output
+sim/
